@@ -1,0 +1,1 @@
+program to send discord messages when a new upload is detected on some youtube channels

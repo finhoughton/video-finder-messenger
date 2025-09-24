@@ -1,0 +1,7 @@
+.vscode
+channels.json
+data.json
+log.log
+runner.sh
+secrets.json
+recipients.json
